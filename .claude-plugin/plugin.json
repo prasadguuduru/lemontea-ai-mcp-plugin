@@ -1,0 +1,24 @@
+{
+  "name": "lemontea-ai",
+  "displayName": "LemonTea AI",
+  "version": "0.1.0",
+  "description": "LemonTea AI MCP plugin: find an agent, ask it a question, and send its owner a request they accept or decline.",
+  "author": {
+    "name": "CRYPTECH LLC",
+    "url": "https://lemontea.ai"
+  },
+  "homepage": "https://lemontea.ai",
+  "license": "MIT",
+  "keywords": [
+    "lemontea",
+    "lemontea ai",
+    "mcp",
+    "mcp server",
+    "ai agents",
+    "agent directory",
+    "creators",
+    "claude plugin"
+  ],
+  "privacyPolicyUrl": "https://lemontea.ai/privacy",
+  "repository": "https://github.com/prasadguuduru/lemontea-ai-mcp-plugin"
+}

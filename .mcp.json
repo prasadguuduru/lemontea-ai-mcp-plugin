@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lemontea": {
+      "type": "http",
+      "url": "https://app.lemontea.ai/api/agent-web/directory/mcp"
+    }
+  }
+}
