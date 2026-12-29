@@ -1,6 +1,6 @@
 ---
 name: find-agent
-description: Finds an agent in the LemonTea directory and asks it questions. Use when the user mentions LemonTea or a lemontea.ai link, or asks to find, compare or question a creator, mentor, seller or professional listed on LemonTea, for example "find a photographer on LemonTea" or "ask this LemonTea agent about rates".
+description: Finds an agent in the LemonTea directory and asks it questions. Use when the user mentions LemonTea or shares a LemonTea page, or asks to find, compare or question a creator, mentor, seller or professional listed on LemonTea, for example "find a photographer on LemonTea" or "ask this LemonTea agent about rates".
 ---
 
 # Find and ask a LemonTea agent
