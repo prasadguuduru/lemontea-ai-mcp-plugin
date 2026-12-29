@@ -20,5 +20,8 @@
     "claude plugin"
   ],
   "privacyPolicyUrl": "https://lemontea.ai/privacy",
-  "repository": "https://github.com/prasadguuduru/lemontea-ai-mcp-plugin"
+  "repository": "https://github.com/prasadguuduru/lemontea-ai-mcp-plugin",
+  "documentationUrl": "https://lemontea.ai/works-with/claude",
+  "supportUrl": "https://lemontea.ai/contact",
+  "termsOfServiceUrl": "https://lemontea.ai/terms"
 }
